@@ -16,6 +16,7 @@
 | --- | --- |
 | [pyfabricops](https://github.com/alisonpezzott/pyfabricops) | Python wrapper for the Microsoft Fabric & Power BI REST APIs. |
 |[pyfabricops-template](https://github.com/alisonpezzott/pyfabricops-template)|Template repository: deploy a Microsoft Fabric workspace to one workspace per environment with pyfabricops, from GitHub Actions or Azure DevOps.|
+|[fabric-apps-cicd](https://github.com/alisonpezzott/fabric-apps-cicd)|Template: CI/CD for a Microsoft Fabric App (Rayfin) with GitHub Actions or Azure Pipelines, one service principal per environment|
 
 ## Old but gold  
 
